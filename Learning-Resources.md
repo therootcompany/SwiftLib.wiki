@@ -1,0 +1,2 @@
+- Swift in 60 Seconds: https://www.youtube.com/playlist?list=PLuoeXyslFTuajnHpp2jKCyOz2ZhP5OTkN
+- TaskGroup: https://www.youtube.com/watch?v=epBbbysk5cU&list=PLwvDm4Vfkdphr2Dl4sY4rS9PLzPdyi8PM&index=8
